@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>Expense Tracker Application</title>
+  </head>
+  <body class="grid place-content-center bg-[#242323]">
+    <div class=" relative container bg-black text-white w-[400px] h-[100vh] ">
+      <h1 class="text-3xl font-bold flex justify-center p-4">Expense Tracker</h1>
+      <div class="balance p-3">
+        <div class="flex justify-center text-4xl font-bold">
+          <p><i class="fa-solid fa-rupee-sign">.</i></p>
+          <p id="netAmount">5000</p>
+        </div>
+        <div class="desc p-1 flex justify-center">Your Balance</div>
+      </div>
+      <div class="transactions pl-3 pr-3">
+        <p class="">Transactions</p>
+        <div class="border-1"></div>
+      </div>
+      <div class="card flex justify-center  mt-4 rounded-sm p-3">
+        <div
+          class=" text-black  bg-white flex justify-between  w-[420px] pl-2 pr-2 sm" id="hi">
+          <p>Youtube Income</p>
+          <div class="flex">
+            <p>+ Rs.3000</p>
+            
+          </div>
+        </div>
+        <div class="button bg-green-600 text-white r">
+           <i class="fa-solid fa-rotate-right"></i>
+        </div>
+      </div>
+      <div class="edit-sec bg-white text-black pl-2 pr-2 flex gap-2 hidden">
+        <div class="edit"><i class="fa-solid fa-pencil"></i> </div>
+        <div class="del"> <i class="fa-solid fa-trash"></i> </div>
+      </div>
+      <div></div>
+      <div class="foot  bg-white absolute w-full bottom-0 text-black p-2">
+        <p class="text-2xl font-semibold  pt-2 pb-2">Add Transactions</p>
+        <form action="" class="" id="transactionform">
+        <div class="detail flex justify-center  pt-2 pb-2">
+          
+            <div class="text text-1xl ">
+                <p class="font-semibold">Text</p>
+                <input type="text" name="text" class="border rounded-sm" placeholder="Enter details...">
+            </div>
+            <div class="amount text-1xl  ">
+                <p class="font-semibold">Amount</p>
+                <input type="number" name="amount"  class="border rounded-sm" placeholder="Amount">
+            </div>
+        </div>
+        <div class="buttons flex justify-between gap-1 w-full">
+            <button type="submit" id="earnBtn"  class=" bg-green-700 text-white  w-1/2 flex flex-col justify-center items-center rounded-sm">
+               <p id="earning">Rs.3000</p>
+               <p>Earnings</p>
+            </buttton>
+            <button type="submit" id="ExpenseBtn" class=" bg-red-800 text-white w-1/2 flex flex-col justify-center items-center rounded-sm">
+               <p id="expense">Rs.0</p>
+               <p>Expenses</p>
+            </button>
+        </div>
+          </form>
+            
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

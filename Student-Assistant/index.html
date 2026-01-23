@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./src/output.css" rel="stylesheet">
+  <title>Calculate your Marks</title>
+  <!-- npx tailwindcss -i ./src/input.css -o ./src/output.css --content ./index.html --watch
+ -->
+</head>
+<body>
+  <div class="backgrond bg-[url('/images/booksImg.jpg')] bg-cover bg-center h-screen w-full flex items-center">
+   <div class="container  flex flex-col items-center justify-center   ">
+    <div class="box bg-[#393e3e] text-white border-2 border-white rounded-2xl">
+          <form action="" onsubmit="calculateMarks(event)" id="calculateForm" class="flex justify-center items-center flex-col gap-2   p-4">
+            <input type="number" id="math"   name="math"   placeholder="Math"  class=" border-2 border-white rounded-sm p-2">
+            <input type="number" id="english"   name="english"  placeholder="English" class=" border-2 border-white rounded-sm p-2">
+            <input type="number" id="urdu"  name="urdu"   placeholder="Urdu" class=" border-2 border-white rounded-sm p-2">
+            <input type="number" id="science"  name="science"   placeholder="Science" class=" border-2 border-white rounded-sm  p-2">
+            <button id="calculte-btn" class="border-amber-50 text-2xl bg-green-600 text-white rounded-sm  p-2"> Calculate
+            </button>
+          </form>
+          <div class="percentage text-3xl font-bold text-white pb-2">
+            <p>Percentage:</p>
+          </div>
+    </div>
+    <!-- <div class="content flex items-center justify-center flex-col">
+      <p class="text-3xl font-semibold text-white">Calculate your</p>
+      <p  class="text-3xl font-semibold text-white">Percentage</p>
+    </div> -->
+   </div>
+
+
+
+  </div>
+</body>
+<script src="script.js"></script>
+
+
+</html>

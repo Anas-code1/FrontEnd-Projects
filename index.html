@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+  </head>
+  <body>
+    <ul class="langua">
+      <li>Ferrari</li>
+    </ul>
+  </body>
+  <script>
+    function addlanguage(lang) {
+      const li = document.createElement('li')
+      li.innerHTML = lang
+      document.querySelector(".langua").appendChild(li);
+    }
+    addlanguage("Porsche");
+    addlanguage("M5 Competition")
+  </script>
+</html>

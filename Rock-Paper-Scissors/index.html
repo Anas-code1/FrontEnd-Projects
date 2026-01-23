@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock , Paper Scissors</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    <div class="flex justify-center items-center text-white bg-indigo-950 text-4xl p-5 font-semibold">
+        Rock, Paper, Scissors 
+    </div>
+    <div class="images flex justify-center items-center mt-10 gap-20">
+        <img id="rock" class="choice w-40 h-40 rounded-full  cursor-pointer object-cover hover:opacity-80 hover:border hover:border-4" src=".\Images\rock.png" alt="Rock">
+        <img id="paper" class=" choice w-40 h-40 rounded-full cursor-pointer object-cover hover:opacity-80 hover:border hover:border-4" src=".\Images\paper.png" alt="Paper">
+        <img id="scissors" class=" choice w-40 h-40 rounded-full cursor-pointer object-cover hover:opacity-80 hover:border hover:border-4" src=".\Images\scissors.png" alt="Scissors">
+    </div>
+    <div class="flex justify-center items-center gap-14">
+        <div class="user font-medium  flex flex-col justify-center items-center mt-10">
+             <p class="text-6xl" id="user-score">0</p>
+             <p class="text-2xl">You</p>
+        </div>
+        <div class="computer font-medium  flex flex-col justify-center items-center mt-10">
+             <p class="text-6xl" id="computer-score">0</p>
+             <p class="text-2xl">Computer</p>
+        </div>
+    </div>
+    <div class="result flex justify-center items-center mt-10">
+        <p class="text-3xl font-semibold bg-[#081B31] text-white p-3 rounded-lg" id="msg">Make your move!</p>
+
+    </div>
+</body>
+<script src="script.js"></script>
+</html>

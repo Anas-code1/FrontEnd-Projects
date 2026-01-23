@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="container bg-purple-400 h-[100vh] grid place-content-center">
+      <div
+        class="card bg-white w-[400px] rounded-sm flex flex-col items-center p-5"
+      >
+        <div class="font-semibold text-3xl p-3">QR Code Generator</div>
+        <div class="pb-3">Enter Text to Convert it into QR</div>
+        <form action="" id="form">
+            <input
+          type="text"
+          class="w-full border rounded px-2 py-1"
+          name="qrText"
+          id="qrText"
+          placeholder="Enter Text"
+        />
+        <button
+          type="submit"
+          class="bg-purple-600 text-white w-full border rounded px-2 py-1 mt-3 cursor-pointer"
+        >
+          Generate
+        </button>
+        </form>
+        
+        <div class=" hidden mt-3 border-2" id="qrContainer">
+          <img src="Images/uffQR.png" class="h-[150px] " alt="QR" id="qrImage" />
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

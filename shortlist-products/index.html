@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="relative w-[650px] m-auto mt-3">
+  <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 -translate-y-1/2 text-gray-500"></i>
+  
+  <input 
+    type="text" 
+    placeholder="Search for Products"
+    id="searchInput"
+    class="w-full pl-10 pr-4 py-2 border-2 border-blue-600 rounded-2xl outline-none focus:ring-2 focus:ring-blue-400"
+  />
+</div>
+
+    <div class="container flex justify-center gap-4 p-4 flex-col items-center " id="container">
+      <div class="card shadow-md w-[650px] min-h-[150px] flex gap-2  m-3 ">
+        <div class="img-container border-r-2 flex flex-1    ">
+          <img
+            class="w-full h-full object-contain"
+            src="https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png"
+            alt=""
+          />
+        </div>
+        <div class="content-container flex flex-[5] flex-col leading-tight ">
+          <h2 class="text-2xl font-semibold leading-tight">Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops</h2>
+          <p class="">
+            Your perfect pack for everyday use and walks in the forest. Stash
+            your laptop (up to 15 inches) in the padded sleeve, your everyday
+          </p>
+          <button class="px-4 py-2 mt-2 bg-blue-600 text-white rounded-lg self-start ml-auto mr-3" >109.95$</button>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

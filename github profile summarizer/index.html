@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <!-- npx tailwindcss -i ./src/input.css -o ./src/output.css --content ./index.html --watch
+ -->
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Github Profile Summary</title>
+    <link href="./src/output.css" rel="stylesheet" />
+  </head>
+  <body>
+    <div class="h-screen flex justify-center items-center flex-col">
+      <div class="text-center space-y-6">
+        <h1 class="text-2xl font-bold">Search Github Profile</h1>
+        <div class="flex w-full justify-center">
+          <input
+            type="text"
+            placeholder="Enter the name"
+            class="border rounded-sm"
+            id="search"
+          />
+          <button class="border rounded-sm bg-purple-600 text-white px-2 cursor-pointer" id="searchbtn">
+            Search
+          </button>
+        </div>
+      </div>
+      <div id="profileContainer" class="w-auto"></div>
+      <div id="loading"></div>
+    </div>
+  </body>
+  <script src="script.js"></script>
+</html>

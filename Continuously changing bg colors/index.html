@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Changing background colors</title>
+  </head>
+  <body>
+    <h1>
+      Hello! Click the start button to activate the color changing function and
+      click stop to make it stop
+    </h1>
+    <button class="start">Start</button>
+    <button class="stop">Stop</button>
+  </body>
+  <script>
+    //Generate a random Color
+    const randomColor = function () {
+      const hex = "0123456789ABCDEF";
+      let color = "#";
+      for (let i = 0; i < 6; i++) {
+        color += hex[Math.floor(Math.random() * 16)];
+      }
+      return color;
+      };
+      let intervalId;
+      const startChangingColor = function(){
+        if(!intervalId){intervalId= setInterval(() => {
+            document.body.style.backgroundColor=randomColor();
+          }, 1000);}
+          
+          
+      }
+
+      const stopChangingColor = function(){
+           clearInterval(intervalId)
+           intervalId = null;
+           
+      }
+
+      document.querySelector('.start').addEventListener('click',startChangingColor)
+      document.querySelector('.stop').addEventListener('click',stopChangingColor)
+  </script>
+</html>
